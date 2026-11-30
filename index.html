@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
+<meta name="theme-color" content="#234236"/>
 <title>Olga Mãe | Brazilian Green Coffee from Sul de Minas</title>
 <meta name="description" content="Brazilian green coffee from Sul de Minas. Commercial to specialty Arabica, FOB Santos, export-ready. Samples on request."/>
 <link rel="icon" href="favicon.svg" type="image/svg+xml"/>
@@ -11,13 +12,13 @@
 <link rel="canonical" href="https://olgamae.com/"/>
 <!-- All seven languages are served from this one URL via the switcher -->
 <link rel="alternate" hreflang="en" href="https://olgamae.com/"/>
-<link rel="alternate" hreflang="ar" href="https://olgamae.com/"/>
-<link rel="alternate" hreflang="pt" href="https://olgamae.com/"/>
-<link rel="alternate" hreflang="fr" href="https://olgamae.com/"/>
-<link rel="alternate" hreflang="tr" href="https://olgamae.com/"/>
-<link rel="alternate" hreflang="hi" href="https://olgamae.com/"/>
-<link rel="alternate" hreflang="de" href="https://olgamae.com/"/>
-<link rel="alternate" hreflang="zh" href="https://olgamae.com/"/>
+<link rel="alternate" hreflang="ar" href="https://olgamae.com/?lang=ar"/>
+<link rel="alternate" hreflang="pt" href="https://olgamae.com/?lang=pt"/>
+<link rel="alternate" hreflang="fr" href="https://olgamae.com/?lang=fr"/>
+<link rel="alternate" hreflang="tr" href="https://olgamae.com/?lang=tr"/>
+<link rel="alternate" hreflang="hi" href="https://olgamae.com/?lang=hi"/>
+<link rel="alternate" hreflang="de" href="https://olgamae.com/?lang=de"/>
+<link rel="alternate" hreflang="zh" href="https://olgamae.com/?lang=zh"/>
 <link rel="alternate" hreflang="x-default" href="https://olgamae.com/"/>
 <!-- Link preview: controls the card shown when olgamae.com is shared in
      WhatsApp, LinkedIn, email or anywhere else. No social account needed. -->
@@ -804,6 +805,7 @@ document.addEventListener('DOMContentLoaded',function(){
     history.replaceState(null,'',location.pathname+location.search);
   });}
 });
+const YEAR=new Date().getFullYear();
 const T = {
  en:{code:'EN',rtl:false,
   g_alt1:'Coffee producer in the plantation, Sul de Minas',g_alt2:'Coffee trees in flower across the plantation, Sul de Minas, Minas Gerais',g_alt3:'Ripening coffee cherries on the branch, Sul de Minas',g_alt4:'Coffee drying patio, Sul de Minas, Minas Gerais',
@@ -879,7 +881,7 @@ const T = {
   hw4d:'Quantity, price, incoterms and payment agreed in writing before shipment.',
   hw5t:'Documentation and shipment',
   hw5d:'Export documentation and logistics handled by our partners, with tracking shared throughout.',
-  ft:'© 2026 Olga Mãe · Sul de Minas, Minas Gerais, Brazil · All rights reserved'
+  ft:'© '+YEAR+' Olga Mãe · Sul de Minas, Minas Gerais, Brazil · All rights reserved'
  },
  ar:{code:'AR',rtl:true,
   g_alt1:'منتج قهوة في المزرعة، سول دي ميناس',g_alt2:'أشجار البن مزهرة في أنحاء المزرعة، سول دي ميناس، ميناس جيرايس',g_alt3:'حبات البن تنضج على الغصن، سول دي ميناس',g_alt4:'ساحة تجفيف القهوة، سول دي ميناس، ميناس جيرايس',
@@ -955,7 +957,7 @@ const T = {
   hw4d:'الكمية والسعر وشروط التسليم والدفع، متفق عليها كتابياً قبل الشحن.',
   hw5t:'الوثائق والشحن',
   hw5d:'وثائق التصدير والخدمات اللوجستية يتولاها شركاؤنا، مع مشاركة التتبع طوال الوقت.',
-  ft:'© 2026 Olga Mãe · سول دي ميناس، ميناس جيرايس، البرازيل · جميع الحقوق محفوظة'
+  ft:'© '+YEAR+' Olga Mãe · سول دي ميناس، ميناس جيرايس، البرازيل · جميع الحقوق محفوظة'
  },
  pt:{code:'PT',rtl:false,
   g_alt1:'Produtor de café na lavoura, Sul de Minas',g_alt2:'Cafezal em flor, Sul de Minas, Minas Gerais',g_alt3:'Grãos de café amadurecendo no galho, Sul de Minas',g_alt4:'Terreiro de secagem de café, Sul de Minas, Minas Gerais',
@@ -964,15 +966,15 @@ const T = {
   h_title:'Café verde brasileiro,<br/><em>direto da origem.</em>',
   h_sub:'Produzimos café no Sul de Minas e buscamos em toda a região, ajudando compradores internacionais a garantir arábica da maior região produtora de arábica do mundo. Do comercial ao especial, com execução profissional de exportação.',
   h_btn1:'O Que Fornecemos',h_btn2:'Solicitar Amostra',
-  a_label:'Quem Somos',a_title:'Produtores de café e<br/><em>parceiros de sourcing.</em>',
+  a_label:'Quem Somos',a_title:'Produtores de café e<br/><em>parceiros de originação.</em>',
   a_p1:'A Olga Mãe está sediada em Minas Gerais. Produzimos nosso próprio café no Sul de Minas e buscamos junto a produtores parceiros em toda a região, para atender ao que compradores internacionais realmente precisam: por perfil, por grau, por volume.',
-  a_p2:'Coordenamos o processo de sourcing na origem. Parceiros de exportação experientes executam a logística, a documentação e o embarque. Os compradores acessam um portfólio amplo de cafés brasileiros, com um processo de exportação profissional por trás de cada embarque.',
+  a_p2:'Coordenamos a originação do café na região. Parceiros de exportação experientes executam a logística, a documentação e o embarque. Os compradores acessam um portfólio amplo de cafés brasileiros, com um processo de exportação profissional por trás de cada embarque.',
   a_quote:'"Conhecemos a região, conhecemos os produtores e sabemos o que os compradores precisam."',
   a_note:'Sul de Minas · Minas Gerais',
   r_label:'Origem',r_title:'Sul de Minas,<br/><em>Minas Gerais.</em>',
   r_sub:'Minas Gerais é a maior produtora de café arábica do mundo, e o Sul de Minas está no seu centro. Clima, solo e gerações de conhecimento produtivo fazem dela uma das origens mais consistentes e respeitadas do mercado.',
   r_k1:'Minas Gerais',r_v1:'Maior região produtora de arábica do mundo',
-  r_k2:'Sul de Minas',r_v2:'Nossa base de sourcing e comunidade produtora',
+  r_k2:'Sul de Minas',r_v2:'Nossa base de originação e comunidade produtora',
   r_k3:'Comercial ao Especial',r_v3:'Gama completa de graus e perfis de xícara',
   r_k4:'Exportação Profissional',r_v4:'Documentação e logística conduzidas corretamente',
   s_label:'O Que Fornecemos',s_title:'Não vendemos um único café.<br/><em>Fornecemos conforme sua necessidade.</em>',
@@ -983,7 +985,7 @@ const T = {
   c4t:'Métodos de Processo',c4d:'Natural, lavado e honey, conforme o perfil desejado.',
   c5t:'Perfis de Xícara',c5d:'Do clássico chocolate e nozes a lotes mais doces e frutados.',
   c6t:'Volumes Flexíveis',c6d:'De um único contêiner a um programa sazonal recorrente.',
-  c7t:'Sourcing Sob Medida',c7d:'Envie a especificação e buscamos o café correspondente.',
+  c7t:'Originação Sob Medida',c7d:'Envie a especificação e buscamos o café correspondente.',
   c8t:'Amostras',c8d:'Disponíveis mediante solicitação. Prove antes de assumir compromisso.',
   sl1:'Origem',sv1:'Sul de Minas, Minas Gerais, Brasil',
   sl2:'Forma',sv2:'Grãos verdes',
@@ -994,9 +996,9 @@ const T = {
   sl7:'Rastreabilidade',sv7:'Documentação EUDR sob consulta',
   sl8:'Amostras',sv8:'Disponíveis sob solicitação',
   s_cta:'Envie Sua Especificação',
-  w_label:'Por Que Trabalhar Conosco',w_title:'Sourcing conduzido corretamente.',
+  w_label:'Por Que Trabalhar Conosco',w_title:'Originação feita com cuidado.',
   w1t:'Café na Origem',w1d:'Estamos na região produtora, não operando de um armazém no exterior.',
-  w2t:'Sourcing Confiável',w2d:'Conhecemos os produtores e a região, então o fornecimento se sustenta safra após safra.',
+  w2t:'Fornecimento Confiável',w2d:'Conhecemos os produtores e a região, então o fornecimento se sustenta safra após safra.',
   w3t:'Perfis Diversos',w3d:'Acesso a diferentes graus, processos e características de xícara.',
   w4t:'Exportação Profissional',w4d:'Documentação, logística e embarque executados por parceiros experientes.',
   w5t:'Rastreabilidade',w5d:'Cada lote documentado: região, safra, método de processamento. Documentação EUDR sob consulta.',
@@ -1031,7 +1033,7 @@ const T = {
   hw4d:'Quantidade, preço, incoterms e pagamento acordados por escrito antes do embarque.',
   hw5t:'Documentação e embarque',
   hw5d:'Documentação de exportação e logística conduzidas por nossos parceiros, com rastreamento compartilhado.',
-  ft:'© 2026 Olga Mãe · Sul de Minas, Minas Gerais, Brasil · Todos os direitos reservados'
+  ft:'© '+YEAR+' Olga Mãe · Sul de Minas, Minas Gerais, Brasil · Todos os direitos reservados'
  },
  fr:{code:'FR',rtl:false,
   g_alt1:'Producteur de café dans la plantation, Sul de Minas',g_alt2:'Caféiers en fleur dans la plantation, Sul de Minas, Minas Gerais',g_alt3:'Cerises de café en maturation sur la branche, Sul de Minas',g_alt4:'Aire de séchage du café, Sul de Minas, Minas Gerais',
@@ -1107,7 +1109,7 @@ const T = {
   hw4d:'Quantité, prix, incoterms et paiement convenus par écrit avant expédition.',
   hw5t:'Documentation et expédition',
   hw5d:'Documentation export et logistique assurées par nos partenaires, avec suivi partagé.',
-  ft:'© 2026 Olga Mãe · Sul de Minas, Minas Gerais, Brésil · Tous droits réservés'
+  ft:'© '+YEAR+' Olga Mãe · Sul de Minas, Minas Gerais, Brésil · Tous droits réservés'
  },
  tr:{code:'TR',rtl:false,
   g_alt1:'Plantasyonda bir kahve üreticisi, Sul de Minas',g_alt2:'Plantasyonda çiçek açmış kahve ağaçları, Sul de Minas, Minas Gerais',g_alt3:'Dalında olgunlaşan kahve meyveleri, Sul de Minas',g_alt4:'Kahve kurutma alanı, Sul de Minas, Minas Gerais',
@@ -1183,7 +1185,7 @@ const T = {
   hw4d:'Miktar, fiyat, teslim şekli ve ödeme sevkiyattan önce yazılı olarak anlaşılır.',
   hw5t:'Belgeler ve sevkiyat',
   hw5d:'İhracat belgeleri ve lojistik ortaklarımızca yürütülür, takip bilgisi paylaşılır.',
-  ft:'© 2026 Olga Mãe · Sul de Minas, Minas Gerais, Brezilya · Tüm hakları saklıdır'
+  ft:'© '+YEAR+' Olga Mãe · Sul de Minas, Minas Gerais, Brezilya · Tüm hakları saklıdır'
  },
  hi:{code:'HI',rtl:false,
   g_alt1:'बागान में कॉफ़ी उत्पादक, Sul de Minas',g_alt2:'बागान में फूलों से लदे कॉफ़ी के पेड़, Sul de Minas, Minas Gerais',g_alt3:'डाल पर पकती कॉफ़ी चेरी, Sul de Minas',g_alt4:'कॉफ़ी सुखाने का आँगन, Sul de Minas, Minas Gerais',
@@ -1259,7 +1261,7 @@ const T = {
   hw4d:'मात्रा, कीमत, इनकोटर्म्स और भुगतान शिपमेंट से पहले लिखित रूप में तय।',
   hw5t:'दस्तावेज़ीकरण और शिपमेंट',
   hw5d:'निर्यात दस्तावेज़ और लॉजिस्टिक्स हमारे साझेदार संभालते हैं, ट्रैकिंग साझा की जाती है।',
-  ft:'© 2026 Olga Mãe · Sul de Minas, Minas Gerais, ब्राज़ील · सर्वाधिकार सुरक्षित'
+  ft:'© '+YEAR+' Olga Mãe · Sul de Minas, Minas Gerais, ब्राज़ील · सर्वाधिकार सुरक्षित'
  },
  de:{code:'DE',rtl:false,
   g_alt1:'Kaffeeproduzent in der Plantage, Sul de Minas',g_alt2:'Blühende Kaffeebäume in der Plantage, Sul de Minas, Minas Gerais',g_alt3:'Reifende Kaffeekirschen am Zweig, Sul de Minas',g_alt4:'Trockenplatz für Kaffee, Sul de Minas, Minas Gerais',
@@ -1335,7 +1337,7 @@ const T = {
   hw4d:'Menge, Preis, Incoterms und Zahlung vor der Verschiffung schriftlich vereinbart.',
   hw5t:'Dokumentation und Verschiffung',
   hw5d:'Exportdokumentation und Logistik durch unsere Partner, mit durchgehender Sendungsverfolgung.',
-  ft:'© 2026 Olga Mãe · Sul de Minas, Minas Gerais, Brasilien · Alle Rechte vorbehalten'
+  ft:'© '+YEAR+' Olga Mãe · Sul de Minas, Minas Gerais, Brasilien · Alle Rechte vorbehalten'
  },
  zh:{code:'ZH',rtl:false,
   g_alt1:'种植园中的咖啡种植者，苏尔德米纳斯',g_alt2:'种植园中盛开的咖啡树，苏尔德米纳斯，米纳斯吉拉斯',g_alt3:'枝头上正在成熟的咖啡果，苏尔德米纳斯',g_alt4:'咖啡晾晒场，苏尔德米纳斯，米纳斯吉拉斯',
@@ -1411,7 +1413,7 @@ const T = {
   hw4d:'数量、价格、贸易术语与付款方式，装运前以书面形式确认。',
   hw5t:'单证与装运',
   hw5d:'出口单证与物流由我们的合作伙伴执行，全程共享追踪信息。',
-  ft:'© 2026 Olga Mãe · 苏尔德米纳斯，米纳斯吉拉斯，巴西 · 版权所有'
+  ft:'© '+YEAR+' Olga Mãe · 苏尔德米纳斯，米纳斯吉拉斯，巴西 · 版权所有'
  }
 };
 
@@ -1522,7 +1524,15 @@ function saveLang(code){
 }
 function initLang(){
  let code=null;
- try{code=localStorage.getItem('olgamae_lang')}catch(e){}
+ try{
+  const q=new URLSearchParams(location.search).get('lang');
+  if(q&&T[q.toLowerCase()]){
+   code=q.toLowerCase();
+   const cl=document.querySelector('link[rel="canonical"]');
+   if(cl)cl.setAttribute('href',code==='en'?'https://olgamae.com/':'https://olgamae.com/?lang='+code);
+  }
+ }catch(e){}
+ if(!code){try{code=localStorage.getItem('olgamae_lang')}catch(e){}}
  if(!code||!T[code]){
   const nav=(navigator.languages&&navigator.languages[0])||navigator.language||'en';
   const base=nav.toLowerCase().split('-')[0];
