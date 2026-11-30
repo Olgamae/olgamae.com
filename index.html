@@ -424,7 +424,10 @@ body.rtl .figure-note{left:auto;right:22px;border-left:none;border-right:2px sol
 body.rtl .contact,body.rtl .contact-inner{text-align:center}
 body.rtl .form{text-align:right}
 body.rtl .field input,body.rtl .field textarea{text-align:right}
-body.rtl .skip{left:auto;right:-9999px}
+.skip{left:12px;top:-200px}
+.skip:focus{top:12px}
+body.rtl .skip{left:auto;right:12px}
+body.rtl .lang-menu{right:auto;left:0}
 body.rtl .skip:focus{right:12px;left:auto}
 body.rtl .row:hover{padding-left:0;padding-right:8px}
 body.rtl .why-i,body.rtl .facts>div,body.rtl .source-head,
@@ -1564,7 +1567,7 @@ const FORM_MSG={
  const btn=form.querySelector('button[type="submit"]');
  const frame=document.createElement('iframe');
  frame.name='fs_frame';frame.title='form';frame.setAttribute('aria-hidden','true');
- frame.style.cssText='position:absolute;width:1px;height:1px;border:0;left:-9999px;top:0';
+ frame.style.cssText='position:absolute;width:1px;height:1px;border:0;left:0;top:-9999px;visibility:hidden';
  document.body.appendChild(frame);
  const cap=form.querySelector('input[name="_captcha"]');if(cap)cap.value='false';
  let sent=false;
