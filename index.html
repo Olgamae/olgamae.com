@@ -1452,6 +1452,7 @@ let cur='en';
 function setLang(code){
  const t=T[code];if(!t)return;
  cur=code;
+ if(typeof applyMeta==='function'){applyMeta(code);if(typeof applyTitle==='function')applyTitle();}
  document.querySelectorAll('[data-i18n]').forEach(el=>{
   const k=el.getAttribute('data-i18n');
   if(t[k]!==undefined)el.innerHTML=t[k];
@@ -1490,7 +1491,24 @@ onScroll();
    it becomes "Origin | Olga Mãe", and it follows the chosen language. */
 const SECTIONS=[['about','n_about'],['region','n_region'],['sourcing','n_sourcing'],
                 ['process','n_process'],['gallery','n_gallery'],['contact','n_contact']];
-const FULL_TITLE='Olga Mãe | Brazilian Green Coffee from Sul de Minas';
+const META_I18N={
+ en:['Olga Mãe | Brazilian Green Coffee from Sul de Minas','Brazilian green coffee from Sul de Minas. Commercial to specialty Arabica, FOB Santos, export-ready. Samples on request.'],
+ pt:['Olga Mãe | Café Verde Brasileiro do Sul de Minas','Café verde brasileiro do Sul de Minas. Arábica comercial a especial, FOB Santos, pronto para exportação. Amostras sob consulta.'],
+ ar:['Olga Mãe | بن أخضر برازيلي من جنوب ميناس','بن أخضر برازيلي من جنوب ميناس. أرابيكا تجارية حتى المختصة، فوب سانتوس، جاهز للتصدير. عينات عند الطلب.'],
+ fr:['Olga Mãe | Café vert brésilien du Sul de Minas','Café vert brésilien du Sul de Minas. Arabica commercial à spécialité, FOB Santos, prêt à l’export. Échantillons sur demande.'],
+ tr:['Olga Mãe | Sul de Minas’tan Brezilya Yeşil Kahvesi','Sul de Minas’tan Brezilya yeşil kahvesi. Ticari ve nitelikli Arabica, FOB Santos, ihracata hazır. Talep üzerine numune.'],
+ hi:['Olga Mãe | सुल डे मिनास से ब्राज़ीलियाई ग्रीन कॉफ़ी','सुल डे मिनास से ब्राज़ीलियाई ग्रीन कॉफ़ी। कमर्शियल से स्पेशियल्टी अरेबिका, FOB सैंटोस, निर्यात के लिए तैयार। अनुरोध पर नमूने।'],
+ de:['Olga Mãe | Brasilianischer Rohkaffee aus Sul de Minas','Brasilianischer Rohkaffee aus Sul de Minas. Arabica von Commercial bis Specialty, FOB Santos, exportbereit. Muster auf Anfrage.'],
+ zh:['Olga Mãe | 来自南米纳斯的巴西生咖啡豆','来自南米纳斯的巴西生咖啡豆。商业级至精品级阿拉比卡，FOB 桑托斯，可直接出口。可应要求提供样品。']
+};
+let FULL_TITLE=META_I18N.en[0];
+function applyMeta(code){
+ const m=META_I18N[code]||META_I18N.en;
+ FULL_TITLE=m[0];
+ const d=document.querySelector('meta[name="description"]');if(d)d.setAttribute('content',m[1]);
+ const ot=document.querySelector('meta[property="og:title"]');if(ot)ot.setAttribute('content',m[0]);
+ const od=document.querySelector('meta[property="og:description"]');if(od)od.setAttribute('content',m[1]);
+}
 let activeSection=null;
 
 function applyTitle(){
